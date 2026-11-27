@@ -1,0 +1,10 @@
+.card:hover {
+  cursor: pointer;
+  transform: translateY(-2px);
+  transition-duration: 0.3s;
+  border-color: var(--bs-info);
+}
+
+.card{
+  transition-duration: 0.3s;
+}
